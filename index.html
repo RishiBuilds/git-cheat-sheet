@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Commands</title>
+</head>
+<body>
+
+    <h1>Git Commands</h1>
+
+    <h3>(1) Configuring Git</h3>
+    <div><code>git --version</code></div>
+    <div><code>git config --global user.name "Your Name"</code></div>
+    <div><code>git config --global user.email "name@example.com"</code></div>
+    <div><code>git config --list</code></div>
+
+    <h3>(2) Clone & Status</h3>
+    <div><code>git clone https://example.com</code> (copy link from GitHub repo)</div>
+    <div><code>git status</code></div>
+    <div><code>cd folder-name</code> (change directory)</div>
+    <div><code>ls</code>, <code>ls -a</code> (list files)</div>
+    <div><code>clear</code> (clear terminal)</div>
+
+    <h3>(3) Add & Commit</h3>
+    <div><code>git add filename</code></div>
+    <div><code>git add .</code> (add all files)</div>
+    <div><code>git commit -m "commit message"</code></div>
+    <div><code>git push origin main</code></div>
+    <div><code>cd ..</code> (go back one directory)</div>
+
+    <h3>(4) Init & Branch Commands</h3>
+    <div><code>mkdir folder-name</code> (create new folder)</div>
+    <div><code>git init</code> (initialize repository)</div>
+    <div><code>git remote add origin https://example.com</code></div>
+    <div><code>git remote -v</code> (check remote)</div>
+    <div><code>git branch</code> (list branches)</div>
+    <div><code>git branch -M main</code> (rename branch)</div>
+    <div><code>git checkout branch-name</code> (switch branch)</div>
+    <div><code>git checkout -b new-branch</code> (create & switch branch)</div>
+    <div><code>git branch -d branch-name</code> (delete branch)</div>
+    <div><code>git diff branch-name</code> (compare branches)</div>
+    <div><code>git merge branch-name</code> (merge branches)</div>
+    <div><code>git pull origin main</code></div>
+
+    <h3>(5) Reset & Logs</h3>
+    <div><code>git reset</code></div>
+    <div><code>git reset HEAD~1</code></div>
+    <div><code>git log</code> (view commit history)</div>
+    <div><code>git reset commit-hash</code></div>
+
+    <h3>(6) GitHub</h3>
+    <div>Fork repository on GitHub</div>
+    <div>Create Pull Request (PR)</div>
+
+</body>
+</html>
